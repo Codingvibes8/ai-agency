@@ -30,13 +30,15 @@ const getService = (id: string): Service | undefined => {
 };
 
 interface ServicePageProps {
-    params: {
-        slug: string;
-    };
+  params: Promise<{
+    slug: string;
+  }>;
 }
 
-const ServicePage: React.FC<ServicePageProps> = ({ params }) => {
-    const service = getService(params.slug);
+const ServicePage: React.FC<ServicePageProps> = async ({ params }) => {
+   
+   const{slug} = await params;
+    const service = getService(slug);
 
     if (!service) {
         return <div>Service not found</div>;

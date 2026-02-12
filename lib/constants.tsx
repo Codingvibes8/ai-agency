@@ -27,11 +27,11 @@ export const homePageData = {
             description:
                 "Transforming businesses with cutting-edge web solutions and AI-powered automation. Tailored for local businesses seeking growth and digital excellence.",
           primaryButtonText: "Explore Services",
-    primaryButtonLink: "/services",
-    secondaryButtonText: "Contact Us",
-    secondaryButtonLink: "/contact",
-    image: "/ai-agency-home.jpg?height=400&width=600",
-    imageAlt: "AI-powered web solutions",
+         primaryButtonLink: "/services",
+          secondaryButtonText: "Contact Us",
+         secondaryButtonLink: "/contact",
+         image: "/ai-agency-home.jpg?height=400&width=600",
+          imageAlt: "AI-powered web solutions",
 },
 
 featuredServices: {

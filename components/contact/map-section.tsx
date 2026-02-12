@@ -1,9 +1,9 @@
 interface MapSectionProps {
+    bgColor?: string;
 }
-
 export default function MapSection({
-                                       bgColor = "bg-slate-50",
-                                   }: MapSectionProps) {
+    bgColor = "bg-slate-50",
+}: MapSectionProps) {
     return (
         <section className={`py-20 px-4 sm:px-6 lg:px-8 ${bgColor}`}>
             <div className="container mx-auto max-w-6xl">
@@ -13,4 +13,4 @@ export default function MapSection({
                 </div>
             </div>
         </section>
-}
+    )}
